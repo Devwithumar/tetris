@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Tetris (but make it Python)
 
 A minimalist Tetris made with Pygame. Blocks fall, you panic, lines clear, you feel powerful for 0.3 seconds, then the Z piece shows up at exactly the wrong time.
@@ -31,3 +32,7 @@ A minimalist Tetris made with Pygame. Blocks fall, you panic, lines clear, you f
 
 ## Disclaimer
 This project is for fun. If you top out, it’s obviously input lag.
+=======
+# tetris
+A minimalist tetris pygame to kill boredom
+>>>>>>> 93e35a5691fd6f55bfe70220870d743951804446
